@@ -1,0 +1,123 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="footer__logo">nowism</span>
+        <p class="footer__tagline">Detail-driven technology for what matters now.</p>
+      </div>
+
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4 class="footer__col-title">Company</h4>
+          <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/products">Products</a></li>
+            <li><a href="/notice">Notice</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Product</h4>
+          <ul>
+            <li><a href="/products#academyos">AcademyOS</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Contact</h4>
+          <ul>
+            <li><a href="mailto:contact@nowism.kr">contact@nowism.kr</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copyright">
+        &copy; {currentYear} Nowism. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    border-top: 1px solid var(--color-gray-100);
+    padding-block: var(--space-4xl) var(--space-2xl);
+    background: var(--color-gray-50);
+  }
+
+  .footer__top {
+    display: grid;
+    gap: var(--space-3xl);
+    margin-bottom: var(--space-3xl);
+  }
+
+  .footer__brand {
+    max-width: 320px;
+  }
+
+  .footer__logo {
+    font-size: 1.125rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    color: var(--color-gray-900);
+  }
+
+  .footer__tagline {
+    margin-top: var(--space-sm);
+    font-size: 0.875rem;
+    color: var(--color-gray-500);
+    line-height: 1.5;
+  }
+
+  .footer__links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: var(--space-2xl);
+  }
+
+  .footer__col-title {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--color-gray-900);
+    margin-bottom: var(--space-md);
+    letter-spacing: 0;
+  }
+
+  .footer__col ul {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  .footer__col a {
+    font-size: 0.875rem;
+    color: var(--color-gray-500);
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .footer__col a:hover {
+    color: var(--color-gray-900);
+  }
+
+  .footer__bottom {
+    padding-top: var(--space-2xl);
+    border-top: 1px solid var(--color-gray-200);
+  }
+
+  .footer__copyright {
+    font-size: 0.8125rem;
+    color: var(--color-gray-400);
+  }
+
+  @media (min-width: 768px) {
+    .footer__top {
+      grid-template-columns: 1fr 2fr;
+    }
+  }
+</style>

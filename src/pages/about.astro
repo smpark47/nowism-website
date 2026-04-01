@@ -1,0 +1,232 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="About — Nowism" description="Nowism은 디테일에 집중하는 기술 기업입니다. 지금 이 순간에 필요한 소프트웨어를 만듭니다.">
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label animate-in">About</span>
+      <h1 class="page-hero__title animate-in animate-in-delay-1">
+        지금, 이 순간에<br/>집중하는 기술
+      </h1>
+      <p class="page-hero__desc animate-in animate-in-delay-2">
+        Nowism은 현장에서 정말 필요한 소프트웨어를 만드는 기술 기업입니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="story">
+        <div class="story__block">
+          <span class="story__label">Origin</span>
+          <h2>이름에 담긴 의미</h2>
+          <p>
+            <strong>Nowism</strong> — 지금 이 순간의 중요함을 뜻합니다.
+            완벽한 타이밍을 기다리기보다, 지금 이 순간에 최선의 기술을 만들겠다는
+            철학이 담겨 있습니다.
+          </p>
+          <p>
+            <em>now</em>의 <em>i</em>, 그리고 <em>sm</em>. IT의 I이자
+            나 자신의 I, 그리고 만드는 사람의 이니셜.
+            개인의 의지와 기술이 결합된 이름입니다.
+          </p>
+        </div>
+
+        <div class="story__block">
+          <span class="story__label">Vision</span>
+          <h2>디테일의 후발주자</h2>
+          <p>
+            우리는 시장의 첫 번째가 되려 하지 않습니다.
+            대신, 기존 제품들이 놓친 디테일을 찾아내고,
+            그 1%의 차이로 사용자 경험을 혁신합니다.
+          </p>
+          <p>
+            빠르게 만들고 고치는 것이 아니라,
+            처음부터 제대로 설계하고 꼼꼼히 만드는 것.
+            그것이 Nowism이 추구하는 기술입니다.
+          </p>
+        </div>
+
+        <div class="story__block">
+          <span class="story__label">Approach</span>
+          <h2>현장에서 출발하는 기술</h2>
+          <p>
+            우리의 첫 번째 제품 AcademyOS는 실제 학원 운영 현장의 문제에서 시작했습니다.
+            원장님들이 매일 겪는 수납, 출결, 재무 관리의 번거로움을
+            기술로 해결하고자 합니다.
+          </p>
+          <p>
+            이론이 아닌 실제 사용자와의 대화에서 요구사항을 발견하고,
+            그들의 워크플로우에 자연스럽게 녹아드는 도구를 만듭니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles -->
+  <section class="section principles" style="background: var(--color-gray-50); border-top: 1px solid var(--color-gray-100); border-bottom: 1px solid var(--color-gray-100);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Principles</span>
+        <h2>우리가 일하는 방식</h2>
+      </div>
+
+      <div class="principles__grid">
+        <div class="principle">
+          <span class="principle__number">01</span>
+          <h3>사용자 우선</h3>
+          <p>기능 목록이 아니라 사용자의 하루를 설계합니다. 모든 의사결정의 기준은 사용자 경험입니다.</p>
+        </div>
+        <div class="principle">
+          <span class="principle__number">02</span>
+          <h3>코드 품질</h3>
+          <p>최신 기술 스택과 클린 아키텍처. 읽기 좋은 코드가 좋은 제품을 만듭니다.</p>
+        </div>
+        <div class="principle">
+          <span class="principle__number">03</span>
+          <h3>점진적 완성</h3>
+          <p>작은 단위로 빠르게 출시하되, 하나하나를 완성도 있게 만듭니다.</p>
+        </div>
+        <div class="principle">
+          <span class="principle__number">04</span>
+          <h3>투명한 소통</h3>
+          <p>내부와 외부 모두에게 솔직하게 소통합니다. 문제를 숨기지 않고 함께 해결합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section">
+    <div class="container container--narrow" style="text-align: center;">
+      <span class="section-label">Contact</span>
+      <h2 style="margin-top: var(--space-md); margin-bottom: var(--space-md);">함께하고 싶다면</h2>
+      <p style="margin-bottom: var(--space-2xl); max-width: 480px; margin-inline: auto;">
+        채용, 제휴, 문의 등 무엇이든 편하게 연락해주세요.
+      </p>
+      <a href="mailto:contact@nowism.kr" class="btn btn--primary">contact@nowism.kr</a>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  /* Page Hero */
+  .page-hero {
+    padding-block: var(--space-4xl) var(--space-3xl);
+    border-bottom: 1px solid var(--color-gray-100);
+  }
+
+  .page-hero__title {
+    margin-top: var(--space-md);
+    margin-bottom: var(--space-lg);
+  }
+
+  .page-hero__desc {
+    font-size: 1.125rem;
+    max-width: 560px;
+  }
+
+  .section-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-gray-400);
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: var(--space-4xl);
+  }
+
+  .section-header h2 {
+    margin-top: var(--space-md);
+  }
+
+  /* Story */
+  .story {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4xl);
+  }
+
+  .story__label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-gray-400);
+    margin-bottom: var(--space-md);
+  }
+
+  .story__block h2 {
+    font-size: 1.5rem;
+    margin-bottom: var(--space-lg);
+  }
+
+  .story__block p {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    margin-bottom: var(--space-md);
+  }
+
+  .story__block p:last-child {
+    margin-bottom: 0;
+  }
+
+  .story__block strong {
+    color: var(--color-gray-900);
+    font-weight: 600;
+  }
+
+  .story__block em {
+    color: var(--color-gray-700);
+    font-style: italic;
+  }
+
+  /* Principles */
+  .principles__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .principle {
+    padding: var(--space-2xl);
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-lg);
+  }
+
+  .principle__number {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    font-family: var(--font-mono);
+    color: var(--color-gray-400);
+    margin-bottom: var(--space-md);
+  }
+
+  .principle h3 {
+    font-size: 1.0625rem;
+    margin-bottom: var(--space-sm);
+  }
+
+  .principle p {
+    font-size: 0.9375rem;
+  }
+
+  @media (min-width: 640px) {
+    .principles__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>

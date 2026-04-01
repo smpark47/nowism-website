@@ -1,0 +1,173 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+// Notice data — 실제 운영시 Markdown 콘텐츠 컬렉션으로 전환 가능
+const notices = [
+  {
+    slug: 'company-establishment-2026',
+    category: '회사 소식',
+    title: 'Nowism 법인 설립 안내',
+    date: '2026-04-02',
+    excerpt: 'Nowism이 법인으로 새롭게 출발합니다. 디테일에 집중하는 기술 기업으로서의 여정을 시작합니다.',
+    pinned: true,
+  },
+  {
+    slug: 'academyos-beta-announcement',
+    category: '제품',
+    title: 'AcademyOS 베타 서비스 오픈 예정',
+    date: '2026-04-02',
+    excerpt: '학원 운영 올인원 플랫폼 AcademyOS의 베타 서비스를 곧 시작합니다. 초기 사용자를 모집합니다.',
+    pinned: false,
+  },
+];
+
+function formatDate(dateStr: string) {
+  const date = new Date(dateStr);
+  return date.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
+}
+---
+
+<BaseLayout title="Notice — Nowism" description="Nowism의 공고, 채용, 회사 소식을 확인하세요.">
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label animate-in">Notice</span>
+      <h1 class="page-hero__title animate-in animate-in-delay-1">공고 & 소식</h1>
+      <p class="page-hero__desc animate-in animate-in-delay-2">
+        Nowism의 최신 소식과 공고를 확인하세요.
+      </p>
+    </div>
+  </section>
+
+  <!-- Notice List -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="notice-list">
+        {notices.map((notice) => (
+          <a href={`/notice/${notice.slug}`} class="notice-item">
+            <div class="notice-item__meta">
+              <span class="notice-item__category">{notice.category}</span>
+              {notice.pinned && <span class="notice-item__pin">고정</span>}
+            </div>
+            <h2 class="notice-item__title">{notice.title}</h2>
+            <p class="notice-item__excerpt">{notice.excerpt}</p>
+            <time class="notice-item__date" datetime={notice.date}>
+              {formatDate(notice.date)}
+            </time>
+          </a>
+        ))}
+      </div>
+
+      {notices.length === 0 && (
+        <div class="notice-empty">
+          <p>아직 등록된 공고가 없습니다.</p>
+        </div>
+      )}
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding-block: var(--space-4xl) var(--space-3xl);
+    border-bottom: 1px solid var(--color-gray-100);
+  }
+
+  .page-hero__title {
+    margin-top: var(--space-md);
+    margin-bottom: var(--space-lg);
+  }
+
+  .page-hero__desc {
+    font-size: 1.125rem;
+    max-width: 560px;
+  }
+
+  .section-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-gray-400);
+  }
+
+  /* Notice List */
+  .notice-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .notice-item {
+    display: block;
+    padding: var(--space-2xl) 0;
+    border-bottom: 1px solid var(--color-gray-100);
+    transition: all var(--duration-fast) var(--ease-out);
+  }
+
+  .notice-item:first-child {
+    border-top: 1px solid var(--color-gray-100);
+  }
+
+  .notice-item:hover {
+    padding-left: var(--space-md);
+  }
+
+  .notice-item__meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-sm);
+  }
+
+  .notice-item__category {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-gray-500);
+    background: var(--color-gray-100);
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--radius-full);
+  }
+
+  .notice-item__pin {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    color: var(--color-gray-700);
+    background: var(--color-gray-200);
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--radius-full);
+  }
+
+  .notice-item__title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .notice-item:hover .notice-item__title {
+    color: var(--color-gray-600);
+  }
+
+  .notice-item__excerpt {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    margin-bottom: var(--space-sm);
+  }
+
+  .notice-item__date {
+    font-size: 0.8125rem;
+    color: var(--color-gray-400);
+  }
+
+  .notice-empty {
+    text-align: center;
+    padding: var(--space-4xl) 0;
+  }
+
+  .notice-empty p {
+    font-size: 1rem;
+  }
+</style>

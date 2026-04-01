@@ -1,0 +1,137 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="AcademyOS 베타 서비스 오픈 예정 — Nowism" description="학원 운영 올인원 플랫폼 AcademyOS의 베타 서비스를 곧 시작합니다.">
+
+  <article class="article">
+    <div class="container container--narrow">
+      <header class="article__header">
+        <a href="/notice" class="article__back">← 목록으로</a>
+        <div class="article__meta">
+          <span class="article__category">제품</span>
+          <time class="article__date" datetime="2026-04-02">2026년 4월 2일</time>
+        </div>
+        <h1 class="article__title">AcademyOS 베타 서비스 오픈 예정</h1>
+      </header>
+
+      <div class="article__body">
+        <p>
+          안녕하세요. Nowism입니다.
+        </p>
+        <p>
+          학원 운영의 모든 것을 하나로 관리할 수 있는 올인원 플랫폼,
+          <strong>AcademyOS</strong>의 베타 서비스를 준비하고 있습니다.
+        </p>
+
+        <h2>AcademyOS란?</h2>
+        <p>
+          AcademyOS는 수납 관리, 학생 관리, 출결 관리, 재무 리포트 등
+          학원 운영에 필요한 핵심 기능을 하나의 플랫폼에서 제공합니다.
+          원장님이 행정 업무가 아닌 교육 본연에 집중할 수 있도록 돕는 것이 목표입니다.
+        </p>
+
+        <h2>베타 테스터 모집</h2>
+        <p>
+          베타 서비스에 참여하실 학원 원장님을 모집합니다.
+          초기 사용자의 소중한 피드백을 바탕으로 제품을 함께 만들어가고자 합니다.
+          관심이 있으신 분은 <a href="mailto:contact@nowism.kr" style="color: var(--color-gray-900); text-decoration: underline;">contact@nowism.kr</a>로 연락해주세요.
+        </p>
+
+        <h2>주요 기능</h2>
+        <p>
+          수납 관리 및 자동 분개, 학생 프로필 및 수강 이력 관리,
+          출결 기록 및 학부모 알림, 월별 재무 리포트, 시간표 편성 등
+          학원 운영에 필요한 핵심 기능들을 제공할 예정입니다.
+        </p>
+
+        <p>
+          정식 출시 일정과 자세한 기능 소개는 추후 공지하겠습니다.
+        </p>
+
+        <p class="article__signature">
+          — Nowism 팀
+        </p>
+      </div>
+    </div>
+  </article>
+
+</BaseLayout>
+
+<style>
+  .article {
+    padding-block: var(--space-3xl) var(--space-5xl);
+  }
+
+  .article__header {
+    margin-bottom: var(--space-3xl);
+    padding-bottom: var(--space-2xl);
+    border-bottom: 1px solid var(--color-gray-100);
+  }
+
+  .article__back {
+    display: inline-block;
+    font-size: 0.875rem;
+    color: var(--color-gray-400);
+    margin-bottom: var(--space-2xl);
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .article__back:hover {
+    color: var(--color-gray-900);
+  }
+
+  .article__meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+  }
+
+  .article__category {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-gray-500);
+    background: var(--color-gray-100);
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--radius-full);
+  }
+
+  .article__date {
+    font-size: 0.8125rem;
+    color: var(--color-gray-400);
+  }
+
+  .article__title {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+  }
+
+  .article__body {
+    font-size: 1.0625rem;
+    line-height: 1.9;
+  }
+
+  .article__body p {
+    color: var(--color-gray-700);
+    margin-bottom: var(--space-lg);
+  }
+
+  .article__body h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-gray-900);
+    margin-top: var(--space-2xl);
+    margin-bottom: var(--space-md);
+  }
+
+  .article__body strong {
+    color: var(--color-gray-900);
+    font-weight: 600;
+  }
+
+  .article__signature {
+    margin-top: var(--space-2xl);
+    font-weight: 500;
+    color: var(--color-gray-900) !important;
+  }
+</style>

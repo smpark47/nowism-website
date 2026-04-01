@@ -1,0 +1,291 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Products — Nowism" description="Nowism이 만드는 제품들. AcademyOS로 학원 운영의 디테일을 혁신합니다.">
+
+  <!-- Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label animate-in">Products</span>
+      <h1 class="page-hero__title animate-in animate-in-delay-1">
+        현장의 문제를<br/>기술로 풀어냅니다
+      </h1>
+      <p class="page-hero__desc animate-in animate-in-delay-2">
+        사용자가 본질에 집중할 수 있도록, 운영의 복잡함을 소프트웨어가 대신합니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- AcademyOS -->
+  <section class="section product" id="academyos">
+    <div class="container">
+      <div class="product__header">
+        <div class="product__badge">Flagship Product</div>
+        <h2 class="product__name">AcademyOS</h2>
+        <p class="product__tagline">학원 운영을 위한 올인원 SaaS 플랫폼</p>
+      </div>
+
+      <div class="product__overview">
+        <p class="product__desc">
+          AcademyOS는 학원 원장님이 매일 마주하는 수납, 출결, 재무 관리의 복잡함을
+          하나의 플랫폼에서 해결합니다. 직관적인 인터페이스와 자동화된 워크플로우로
+          운영 효율을 극대화하고, 원장님이 교육 본연에 집중할 수 있도록 지원합니다.
+        </p>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2"/>
+              <line x1="2" y1="10" x2="22" y2="10"/>
+            </svg>
+          </div>
+          <h3>수납 관리</h3>
+          <p>학생별 수납 내역을 한눈에 관리하고, 미수금 알림과 자동 정산으로 놓치는 매출이 없도록 합니다.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3>학생 관리</h3>
+          <p>학생 프로필, 수강 이력, 학부모 연락처까지 체계적으로 관리합니다. 검색과 필터로 필요한 정보를 바로 찾습니다.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4"/>
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+            </svg>
+          </div>
+          <h3>출결 관리</h3>
+          <p>QR 체크인부터 수동 출결까지. 보강, 결석, 지각을 정확하게 기록하고 학부모에게 실시간 알림을 보냅니다.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20V10"/>
+              <path d="M18 20V4"/>
+              <path d="M6 20v-4"/>
+            </svg>
+          </div>
+          <h3>재무 리포트</h3>
+          <p>수입·지출을 자동 분개하여 전표를 생성합니다. 월별 재무 리포트로 학원의 재정 건강 상태를 한눈에 파악합니다.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3>시간표·클래스</h3>
+          <p>드래그 앤 드롭으로 시간표를 편성하고, 클래스별 정원 관리와 대기자 명단을 운영합니다.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+            </svg>
+          </div>
+          <h3>설정·커스텀</h3>
+          <p>학원의 운영 방식에 맞게 수납 항목, 알림 규칙, 권한 설정을 자유롭게 커스터마이징합니다.</p>
+        </div>
+      </div>
+
+      <!-- Tech Stack -->
+      <div class="tech-section">
+        <h3 class="tech-section__title">Built with Modern Stack</h3>
+        <div class="tech-pills">
+          <span class="tech-pill">Next.js 14</span>
+          <span class="tech-pill">FastAPI</span>
+          <span class="tech-pill">PostgreSQL</span>
+          <span class="tech-pill">TypeScript</span>
+          <span class="tech-pill">Tailwind CSS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coming Soon -->
+  <section class="section section--sm" style="background: var(--color-gray-50); border-top: 1px solid var(--color-gray-100);">
+    <div class="container container--narrow" style="text-align: center;">
+      <span class="section-label">Coming Soon</span>
+      <h2 style="margin-bottom: var(--space-md);">더 많은 제품이 준비 중입니다</h2>
+      <p style="max-width: 480px; margin-inline: auto;">
+        교육 현장을 넘어, 다양한 비즈니스 영역에서 디테일의 차이를 만들어갈 예정입니다.
+      </p>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  /* Page Hero */
+  .page-hero {
+    padding-block: var(--space-4xl) var(--space-3xl);
+    border-bottom: 1px solid var(--color-gray-100);
+  }
+
+  .page-hero__title {
+    margin-top: var(--space-md);
+    margin-bottom: var(--space-lg);
+  }
+
+  .page-hero__desc {
+    font-size: 1.125rem;
+    max-width: 560px;
+  }
+
+  /* Product */
+  .product__header {
+    margin-bottom: var(--space-3xl);
+  }
+
+  .product__badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--color-gray-600);
+    background: var(--color-gray-100);
+    border-radius: var(--radius-full);
+    margin-bottom: var(--space-lg);
+  }
+
+  .product__name {
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: -0.03em;
+    margin-bottom: var(--space-sm);
+  }
+
+  .product__tagline {
+    font-size: 1.125rem;
+    color: var(--color-gray-500);
+  }
+
+  .product__overview {
+    margin-bottom: var(--space-4xl);
+    max-width: 640px;
+  }
+
+  .product__desc {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+  }
+
+  /* Features Grid */
+  .features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-4xl);
+  }
+
+  .feature-card {
+    padding: var(--space-2xl);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-lg);
+    transition: all var(--duration-normal) var(--ease-out);
+  }
+
+  .feature-card:hover {
+    border-color: var(--color-gray-200);
+    box-shadow: var(--shadow-md);
+  }
+
+  .feature-card__icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-gray-50);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-lg);
+    color: var(--color-gray-700);
+  }
+
+  .feature-card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: var(--space-sm);
+  }
+
+  .feature-card p {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  /* Tech */
+  .tech-section {
+    text-align: center;
+    padding: var(--space-3xl);
+    background: var(--color-gray-50);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--color-gray-100);
+  }
+
+  .tech-section__title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-gray-400);
+    margin-bottom: var(--space-lg);
+  }
+
+  .tech-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-sm);
+  }
+
+  .tech-pill {
+    padding: 0.375rem 0.875rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--color-gray-700);
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-full);
+    font-family: var(--font-mono);
+  }
+
+  .section-label {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-gray-400);
+  }
+
+  @media (min-width: 640px) {
+    .features-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .features-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>
