@@ -6,7 +6,11 @@ const currentYear = new Date().getFullYear();
   <div class="container">
     <div class="footer__top">
       <div class="footer__brand">
-        <span class="footer__logo">nowism</span>
+        <span class="footer__logo">
+          <span class="logo-wordmark">
+            <span class="lc-n">N</span><span class="lc-o">O</span><span class="lc-w">W</span><span class="lc-i">i</span><span class="lc-s">S</span><span class="lc-m">M</span>
+          </span>
+        </span>
         <p class="footer__tagline">Detail-driven technology for what matters now.</p>
       </div>
 
@@ -62,11 +66,34 @@ const currentYear = new Date().getFullYear();
   }
 
   .footer__logo {
-    font-size: 1.125rem;
-    font-weight: 700;
-    letter-spacing: -0.03em;
+    display: inline-block;
     color: var(--color-gray-900);
   }
+
+  .footer__logo .logo-wordmark {
+    display: inline-flex;
+    align-items: flex-end;
+    transform: skewX(-6deg);
+    line-height: 1;
+  }
+
+  .footer__logo .logo-wordmark span {
+    display: inline-block;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 900;
+    letter-spacing: -0.05em;
+    color: var(--color-gray-900);
+    text-transform: uppercase;
+  }
+
+  .footer__logo .logo-wordmark .lc-i { text-transform: lowercase; }
+  .footer__logo .logo-wordmark .lc-n { transform: translateY(0px); }
+  .footer__logo .logo-wordmark .lc-o { transform: translateY(1.5px); }
+  .footer__logo .logo-wordmark .lc-w { transform: translateY(3px); }
+  .footer__logo .logo-wordmark .lc-i { transform: translateY(2.5px); }
+  .footer__logo .logo-wordmark .lc-s { transform: translateY(1.5px); }
+  .footer__logo .logo-wordmark .lc-m { transform: translateY(0px); }
 
   .footer__tagline {
     margin-top: var(--space-sm);

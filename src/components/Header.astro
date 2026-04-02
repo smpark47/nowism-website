@@ -11,7 +11,9 @@ const navItems = [
 <header class="header" id="site-header">
   <div class="header__inner container">
     <a href="/" class="header__logo" aria-label="Nowism Home">
-      <span class="logo-text">nowism</span>
+      <span class="logo-wordmark">
+        <span class="lc-n">N</span><span class="lc-o">O</span><span class="lc-w">W</span><span class="lc-i">i</span><span class="lc-s">S</span><span class="lc-m">M</span>
+      </span>
     </a>
 
     <nav class="header__nav" aria-label="Main navigation">
@@ -103,12 +105,33 @@ const navItems = [
     z-index: 101;
   }
 
-  .logo-text {
-    font-size: 1.25rem;
-    font-weight: 700;
-    letter-spacing: -0.03em;
-    color: var(--color-gray-900);
+  .logo-wordmark {
+    display: inline-flex;
+    align-items: flex-end;
+    transform: skewX(-6deg);
+    line-height: 1;
   }
+
+  .logo-wordmark span {
+    display: inline-block;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: -0.05em;
+    color: var(--color-gray-900);
+    text-transform: uppercase;
+  }
+
+  .logo-wordmark .lc-i {
+    text-transform: lowercase;
+  }
+
+  .logo-wordmark .lc-n { transform: translateY(0px); }
+  .logo-wordmark .lc-o { transform: translateY(1.5px); }
+  .logo-wordmark .lc-w { transform: translateY(3px); }
+  .logo-wordmark .lc-i { transform: translateY(2.5px); }
+  .logo-wordmark .lc-s { transform: translateY(1.5px); }
+  .logo-wordmark .lc-m { transform: translateY(0px); }
 
   .header__nav {
     display: none;
