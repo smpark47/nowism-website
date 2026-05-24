@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nowism Logo v10</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&family=Fredoka:wght@700&family=Baloo+2:wght@800&family=Rubik:wght@900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, sans-serif; background: #e8e8e8; padding: 40px 20px; }
+  h1 { text-align: center; font-size: 18px; font-weight: 600; color: #333; margin-bottom: 4px; }
+  .sub { text-align: center; font-size: 11px; color: #999; margin-bottom: 40px; line-height: 1.6; }
+  .label { font-size: 12px; font-weight: 600; color: #555; margin-bottom: 4px; }
+  .desc { font-size: 10px; color: #aaa; margin-bottom: 14px; line-height: 1.5; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 40px; }
+  .card {
+    background: #fff; border-radius: 16px; padding: 52px 20px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    border: 1px solid #e0e0e0; overflow: hidden;
+  }
+  .card:hover { box-shadow: 0 12px 40px rgba(0,0,0,.06); }
+  .dk { background: #0c0c0c; border-color: #1a1a1a; }
+  .blue-bg { background: #2563EB; border-color: #1d4ed8; }
+  .tag { font-size: 9px; color: #bbb; letter-spacing: .08em; text-transform: uppercase; margin-top: 18px; }
+  .dk .tag, .blue-bg .tag { color: #555; }
+
+  .logo {
+    display: flex;
+    align-items: flex-end;
+    transform: skewX(-6deg);
+  }
+  .logo span {
+    display: inline-block;
+    font-size: 72px;
+    line-height: 1;
+    letter-spacing: -3px;
+    color: #1a1a1a;
+    text-transform: uppercase;
+  }
+  .dk .logo span { color: #f0f0f0; }
+  .blue-bg .logo span { color: #ffffff; }
+
+  /* i만 소문자 — 기본은 모노톤 (다른 글자와 같은 색) */
+  .logo .i-char { text-transform: lowercase; }
+
+  /* U커브 */
+  .logo .c-n { transform: translateY(0px); }
+  .logo .c-o { transform: translateY(6px); }
+  .logo .c-w { transform: translateY(12px); }
+  .logo .c-i { transform: translateY(10px); }
+  .logo .c-s { transform: translateY(6px); }
+  .logo .c-m { transform: translateY(0px); }
+
+  .subtle .c-o { transform: translateY(3px); }
+  .subtle .c-w { transform: translateY(6px); }
+  .subtle .c-i { transform: translateY(5px); }
+  .subtle .c-s { transform: translateY(3px); }
+
+  .deep .c-o { transform: translateY(10px); }
+  .deep .c-w { transform: translateY(18px); }
+  .deep .c-i { transform: translateY(16px); }
+  .deep .c-s { transform: translateY(10px); }
+
+  .f-nunito span { font-family: 'Nunito', sans-serif; font-weight: 900; }
+  .f-fredoka span { font-family: 'Fredoka', sans-serif; font-weight: 700; }
+  .f-baloo span { font-family: 'Baloo 2', sans-serif; font-weight: 800; }
+  .f-rubik span { font-family: 'Rubik', sans-serif; font-weight: 900; }
+
+  .no-skew { transform: skewX(0deg); }
+  .more-skew { transform: skewX(-10deg); }
+</style>
+</head>
+<body>
+
+<h1>NOWiSM — v10 Monotone</h1>
+<p class="sub">전체 모노톤. i만 소문자 + U커브 + wavve 슬랜트. i의 dot이 대문자 라인 위로 자연스럽게 돌출.</p>
+
+<!-- ===== 1. Nunito Black ===== -->
+<p class="label">1 — Nunito Black</p>
+<div class="grid">
+  <div class="card">
+    <div class="logo f-nunito">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Light</div>
+  </div>
+  <div class="card dk">
+    <div class="logo f-nunito">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Dark</div>
+  </div>
+  <div class="card blue-bg">
+    <div class="logo f-nunito">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">White on Blue</div>
+  </div>
+  <div class="card" style="background:#1a1a1a;border-color:#1a1a1a;">
+    <div class="logo f-nunito" style="transform:skewX(-6deg);">
+      <span class="c-n" style="color:#fff">N</span><span class="c-o" style="color:#fff">O</span><span class="c-w" style="color:#fff">W</span><span class="c-i i-char" style="color:#fff">i</span><span class="c-s" style="color:#fff">S</span><span class="c-m" style="color:#fff">M</span>
+    </div>
+    <div class="tag" style="color:#555">Pure White on Black</div>
+  </div>
+</div>
+
+<!-- ===== 2. Fredoka ===== -->
+<p class="label">2 — Fredoka Bold</p>
+<div class="grid">
+  <div class="card">
+    <div class="logo f-fredoka">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Light</div>
+  </div>
+  <div class="card dk">
+    <div class="logo f-fredoka">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Dark</div>
+  </div>
+</div>
+
+<!-- ===== 3. Baloo 2 ===== -->
+<p class="label">3 — Baloo 2 ExtraBold</p>
+<div class="grid">
+  <div class="card">
+    <div class="logo f-baloo">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Light</div>
+  </div>
+  <div class="card dk">
+    <div class="logo f-baloo">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Dark</div>
+  </div>
+</div>
+
+<!-- ===== 4. Rubik Black ===== -->
+<p class="label">4 — Rubik Black</p>
+<div class="grid">
+  <div class="card">
+    <div class="logo f-rubik">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Light</div>
+  </div>
+  <div class="card dk">
+    <div class="logo f-rubik">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Dark</div>
+  </div>
+</div>
+
+<!-- ===== 5. 기울기 비교 ===== -->
+<p class="label">5 — 기울기 비교 (Nunito)</p>
+<div class="grid">
+  <div class="card">
+    <div class="logo f-nunito no-skew">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">0°</div>
+  </div>
+  <div class="card">
+    <div class="logo f-nunito">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">6°</div>
+  </div>
+  <div class="card">
+    <div class="logo f-nunito more-skew">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">10°</div>
+  </div>
+  <div class="card dk">
+    <div class="logo f-nunito more-skew">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">10° Dark</div>
+  </div>
+</div>
+
+<!-- ===== 6. U커브 진폭 비교 ===== -->
+<p class="label">6 — U커브 진폭 (Nunito, 6°)</p>
+<div class="grid">
+  <div class="card">
+    <div class="logo f-nunito subtle">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Subtle</div>
+  </div>
+  <div class="card">
+    <div class="logo f-nunito">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Medium</div>
+  </div>
+  <div class="card">
+    <div class="logo f-nunito deep">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Deep</div>
+  </div>
+  <div class="card dk">
+    <div class="logo f-nunito deep">
+      <span class="c-n">N</span><span class="c-o">O</span><span class="c-w">W</span><span class="c-i i-char">i</span><span class="c-s">S</span><span class="c-m">M</span>
+    </div>
+    <div class="tag">Deep Dark</div>
+  </div>
+</div>
+
+</body>
+</html>

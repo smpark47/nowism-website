@@ -34,15 +34,29 @@ const currentYear = new Date().getFullYear();
         <div class="footer__col">
           <h4 class="footer__col-title">Contact</h4>
           <ul>
-            <li><a href="mailto:contact@nowism.kr">contact@nowism.kr</a></li>
+            <li><a href="mailto:nowism43@gmail.com">nowism43@gmail.com</a></li>
           </ul>
         </div>
       </div>
     </div>
 
     <div class="footer__bottom">
+      <div class="footer__business">
+        <p class="footer__business-line">
+          <span>유한책임회사 나우이즘 (NOWiSM LLC)</span>
+          <span class="footer__sep">·</span>
+          <span>대표 박선민</span>
+          <span class="footer__sep">·</span>
+          <span>사업자등록번호 591-87-03713</span>
+        </p>
+        <p class="footer__business-line">
+          <span>충북 진천군 이월면 문화마을안길 16-12, 2층</span>
+          <span class="footer__sep">·</span>
+          <span><a href="mailto:nowism43@gmail.com">nowism43@gmail.com</a></span>
+        </p>
+      </div>
       <p class="footer__copyright">
-        &copy; {currentYear} Nowism. All rights reserved.
+        &copy; {currentYear} NOWiSM LLC. All rights reserved.
       </p>
     </div>
   </div>
@@ -135,6 +149,33 @@ const currentYear = new Date().getFullYear();
   .footer__bottom {
     padding-top: var(--space-2xl);
     border-top: 1px solid var(--color-gray-200);
+  }
+
+  .footer__business {
+    margin-bottom: var(--space-md);
+  }
+
+  .footer__business-line {
+    font-size: 0.75rem;
+    color: var(--color-gray-500);
+    line-height: 1.7;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  .footer__business-line a {
+    color: var(--color-gray-500);
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .footer__business-line a:hover {
+    color: var(--color-gray-900);
+  }
+
+  .footer__sep {
+    color: var(--color-gray-300);
+    margin-inline: 0.125rem;
   }
 
   .footer__copyright {
