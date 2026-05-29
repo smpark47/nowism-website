@@ -2,109 +2,136 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="Products — Nowism" description="Nowism이 만드는 제품들. AcademyOS로 학원 운영의 디테일을 혁신합니다.">
+<BaseLayout title="Products — Nowism" description="Nowism이 만드는 제품들 — AcademyOS, Cogito High, Ipsifinder. 한국 교육 시장의 디테일을 혁신합니다.">
 
   <!-- Hero -->
   <section class="page-hero">
     <div class="container">
       <span class="section-label animate-in">Products</span>
       <h1 class="page-hero__title animate-in animate-in-delay-1">
-        현장의 문제를<br/>기술로 풀어냅니다
+        한국 교육 시장의<br/>디테일을 다시 설계합니다
       </h1>
       <p class="page-hero__desc animate-in animate-in-delay-2">
-        사용자가 본질에 집중할 수 있도록, 운영의 복잡함을 소프트웨어가 대신합니다.
+        NOWiSM은 학원 운영자, 학생, 학부모를 위한 세 가지 제품을 개발 중입니다.
+        AI와 한국 교육 도메인 전문성으로 운영의 복잡함을 해결합니다.
       </p>
     </div>
   </section>
 
+  <!-- Product Index -->
+  <section class="section section--sm" style="border-bottom: 1px solid var(--color-gray-100);">
+    <div class="container">
+      <div class="product-index">
+        <a href="#academyos" class="product-index__item">
+          <span class="product-index__num">01</span>
+          <span class="product-index__name">AcademyOS</span>
+          <span class="product-index__tag">학원 운영 SaaS · 베타</span>
+        </a>
+        <a href="#cogito-high" class="product-index__item">
+          <span class="product-index__num">02</span>
+          <span class="product-index__name">Cogito High</span>
+          <span class="product-index__tag">수학 문제은행 · 개발 중</span>
+        </a>
+        <a href="#ipsifinder" class="product-index__item">
+          <span class="product-index__num">03</span>
+          <span class="product-index__name">Ipsifinder</span>
+          <span class="product-index__tag">입시 컨설팅 · 운영 중</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
   <!-- AcademyOS -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
   <section class="section product" id="academyos">
     <div class="container">
       <div class="product__header">
-        <div class="product__badge">Flagship Product</div>
+        <div class="product__badge">Flagship Product · Private Beta</div>
         <h2 class="product__name">AcademyOS</h2>
-        <p class="product__tagline">학원 운영을 위한 올인원 SaaS 플랫폼</p>
+        <p class="product__tagline">학원 운영의 모든 것, 하나의 SaaS로</p>
       </div>
 
       <div class="product__overview">
         <p class="product__desc">
-          AcademyOS는 학원 원장님이 매일 마주하는 수납, 출결, 재무 관리의 복잡함을
-          하나의 플랫폼에서 해결합니다. 직관적인 인터페이스와 자동화된 워크플로우로
-          운영 효율을 극대화하고, 원장님이 교육 본연에 집중할 수 있도록 지원합니다.
+          AcademyOS는 한국 학원(80,000+ 시장)을 위한 클라우드 기반 통합 운영 플랫폼입니다.
+          수납·학생관리·출결·재무·시간표를 하나로 통합하고, Anthropic Claude API로
+          월간 학생 보고서를 자동 생성합니다. 창업자가 직접 운영하는 서울더함에듀(충북 진천)에서
+          베타 검증 중이며, 2026년 3분기 정식 출시 예정입니다.
         </p>
       </div>
 
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-card__value">80,000+</div>
+          <div class="stat-card__label">한국 학원 (목표 시장)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__value">~3M</div>
+          <div class="stat-card__label">월간 Claude 토큰 (베타)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__value">Q3 2026</div>
+          <div class="stat-card__label">정식 출시 예정</div>
+        </div>
+      </div>
+
       <!-- Features Grid -->
+      <h3 class="features-title">핵심 기능</h3>
       <div class="features-grid">
         <div class="feature-card">
-          <div class="feature-card__icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="2" y="5" width="20" height="14" rx="2"/>
-              <line x1="2" y1="10" x2="22" y2="10"/>
-            </svg>
-          </div>
-          <h3>수납 관리</h3>
-          <p>학생별 수납 내역을 한눈에 관리하고, 미수금 알림과 자동 정산으로 놓치는 매출이 없도록 합니다.</p>
+          <div class="feature-card__icon">💳</div>
+          <h3>수납 관리 · 자동 분개</h3>
+          <p>토스페이먼츠 + 지역사랑상품권 결제 통합. 학부모 알림톡 자동 발송, 미납 추적, 결제 → 자동 전표 생성으로 회계 업무 시간을 0으로 만듭니다.</p>
         </div>
 
         <div class="feature-card">
-          <div class="feature-card__icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-              <circle cx="9" cy="7" r="4"/>
-              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-            </svg>
-          </div>
-          <h3>학생 관리</h3>
-          <p>학생 프로필, 수강 이력, 학부모 연락처까지 체계적으로 관리합니다. 검색과 필터로 필요한 정보를 바로 찾습니다.</p>
+          <div class="feature-card__icon">👥</div>
+          <h3>학생 · 학부모 관리</h3>
+          <p>학생 프로필 + 학부모 연락처 + 학교/학년 + NEIS 학교 데이터 자동 매칭. 다자녀 가정 관리, 형제 할인, 상담 기록 통합.</p>
         </div>
 
         <div class="feature-card">
-          <div class="feature-card__icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 11l3 3L22 4"/>
-              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
-            </svg>
-          </div>
-          <h3>출결 관리</h3>
-          <p>QR 체크인부터 수동 출결까지. 보강, 결석, 지각을 정확하게 기록하고 학부모에게 실시간 알림을 보냅니다.</p>
+          <div class="feature-card__icon">📅</div>
+          <h3>출결 · 실시간 알림</h3>
+          <p>QR/NFC 키오스크 출결 체크인. 등원/하원 시점 학부모 자동 알림톡. 결석/지각 시 자동 사유 확인 요청. 주간 출결 일괄 입력.</p>
         </div>
 
         <div class="feature-card">
-          <div class="feature-card__icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 20V10"/>
-              <path d="M18 20V4"/>
-              <path d="M6 20v-4"/>
-            </svg>
-          </div>
-          <h3>재무 리포트</h3>
-          <p>수입·지출을 자동 분개하여 전표를 생성합니다. 월별 재무 리포트로 학원의 재정 건강 상태를 한눈에 파악합니다.</p>
+          <div class="feature-card__icon" style="background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%);">🤖</div>
+          <h3>AI 월간 보고서 <span class="badge-ai">AI</span></h3>
+          <p>Anthropic Claude로 학생별 월간 진척 보고서 자동 초안 생성. 출결·평가·과제·태도 데이터를 종합해 학부모용 한국어 보고서로 변환. 강사 수정·승인 후 발송.</p>
         </div>
 
         <div class="feature-card">
-          <div class="feature-card__icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
-              <line x1="16" y1="2" x2="16" y2="6"/>
-              <line x1="8" y1="2" x2="8" y2="6"/>
-              <line x1="3" y1="10" x2="21" y2="10"/>
-            </svg>
-          </div>
-          <h3>시간표·클래스</h3>
-          <p>드래그 앤 드롭으로 시간표를 편성하고, 클래스별 정원 관리와 대기자 명단을 운영합니다.</p>
+          <div class="feature-card__icon">📊</div>
+          <h3>재무 리포트 · 세무 연동</h3>
+          <p>월별 손익계산서, 분개 장부, 부가세 신고용 자료 자동 생성. 홈택스 연동 준비 중. 세무사 협업을 위한 엑셀/CSV export 지원.</p>
         </div>
 
         <div class="feature-card">
-          <div class="feature-card__icon">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="3"/>
-              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/>
-            </svg>
-          </div>
-          <h3>설정·커스텀</h3>
-          <p>학원의 운영 방식에 맞게 수납 항목, 알림 규칙, 권한 설정을 자유롭게 커스터마이징합니다.</p>
+          <div class="feature-card__icon">🗓️</div>
+          <h3>시간표 · 클래스 · 보강</h3>
+          <p>드래그앤드롭 시간표 편성, 교실 충돌 자동 감지. 보강·휴강 알림 자동화, 강사별 시간표/급여 연동.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">📱</div>
+          <h3>학부모 앱 · 강사 앱</h3>
+          <p>iOS/Android 네이티브 앱. 학부모는 수납·출결·보고서 조회, 강사는 출결 체크/일일 기록 입력. React Native 기반.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🚌</div>
+          <h3>셔틀버스 · 노선 관리</h3>
+          <p>차량 등록, 노선 편성, 학생 탑승 명단 관리. 학원교통안전법 준수 자료 자동 생성 (어린이통학버스).</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">⚙️</div>
+          <h3>멀티 테넌트 · 권한 관리</h3>
+          <p>학원별 데이터 완전 분리, RBAC 역할 기반 권한. 원장/관리자/강사/스태프 4단계, 학원 브랜딩 커스터마이징.</p>
         </div>
       </div>
 
@@ -114,22 +141,178 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="tech-pills">
           <span class="tech-pill">Next.js 14</span>
           <span class="tech-pill">FastAPI</span>
-          <span class="tech-pill">PostgreSQL</span>
+          <span class="tech-pill">PostgreSQL 16</span>
           <span class="tech-pill">TypeScript</span>
           <span class="tech-pill">Tailwind CSS</span>
+          <span class="tech-pill">Anthropic Claude</span>
+          <span class="tech-pill">React Native</span>
+          <span class="tech-pill">Docker</span>
+        </div>
+      </div>
+
+      <!-- Beta CTA -->
+      <div class="cta-box">
+        <div class="cta-box__content">
+          <h3>베타 학원을 모집합니다</h3>
+          <p>
+            서울더함에듀에서 자체 베타 검증 중이며, 추가로 1~5곳의 학원을 베타 파트너로
+            모집합니다. 베타 기간 무료 + 1:1 셋업 지원 + 영구 할인 혜택을 제공합니다.
+          </p>
+          <a href="mailto:admin@nowism.kr?subject=AcademyOS%20베타%20신청&body=학원명%3A%0A원장님%20성함%3A%0A연락처%3A%0A학생%20수%3A%0A관심%20기능%3A" class="btn btn--primary">베타 신청하기</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Coming Soon -->
-  <section class="section section--sm" style="background: var(--color-gray-50); border-top: 1px solid var(--color-gray-100);">
-    <div class="container container--narrow" style="text-align: center;">
-      <span class="section-label">Coming Soon</span>
-      <h2 style="margin-bottom: var(--space-md);">더 많은 제품이 준비 중입니다</h2>
-      <p style="max-width: 480px; margin-inline: auto;">
-        교육 현장을 넘어, 다양한 비즈니스 영역에서 디테일의 차이를 만들어갈 예정입니다.
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- Cogito High -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section class="section product product--alt" id="cogito-high" style="background: var(--color-gray-50); border-top: 1px solid var(--color-gray-100); border-bottom: 1px solid var(--color-gray-100);">
+    <div class="container">
+      <div class="product__header">
+        <div class="product__badge">EdTech Content · In Development</div>
+        <h2 class="product__name">Cogito High</h2>
+        <p class="product__tagline">수학 문제은행 + AI 변형 문제 생성</p>
+      </div>
+
+      <div class="product__overview">
+        <p class="product__desc">
+          Cogito High는 한국 중·고등 수학 문제은행 서비스입니다.
+          현재 30만+ 문제를 추출·정제했으며, Anthropic Claude를 활용해
+          각 기본 문제의 변형 문제와 단계별 풀이를 자동 생성합니다.
+          그림 자동화 파이프라인 개발 중이며, AcademyOS와 연동되어 학원 강사가
+          쉽게 활용할 수 있도록 통합됩니다.
+        </p>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-card__value">300,000+</div>
+          <div class="stat-card__label">기본 문제 추출 완료</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__value">AI 자동화</div>
+          <div class="stat-card__label">변형 문제 + 풀이 생성</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__value">2026</div>
+          <div class="stat-card__label">베타 출시 예정</div>
+        </div>
+      </div>
+
+      <div class="features-grid features-grid--2col">
+        <div class="feature-card">
+          <div class="feature-card__icon">📚</div>
+          <h3>30만+ 문제 코퍼스</h3>
+          <p>중1~고3 수학 전 과정. 기출/모의고사/교재 출처별 분류, 단원·난이도·유형별 다층 인덱싱.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon" style="background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%);">🧠</div>
+          <h3>AI 변형 문제 <span class="badge-ai">AI</span></h3>
+          <p>Claude로 기본 문제의 숫자/조건/문맥 변형. 같은 개념을 다른 각도로 검증할 수 있는 유형별 변형 자동 생성.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon" style="background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%);">📝</div>
+          <h3>단계별 풀이 <span class="badge-ai">AI</span></h3>
+          <p>각 문제별 자동 단계별 풀이. 학생 수준에 맞춰 자세함 조절 가능 (요약형/상세형).</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🎨</div>
+          <h3>그림 자동 생성</h3>
+          <p>도형·그래프 자동 렌더링 파이프라인 개발 중. SVG 기반 정밀한 수학 그림 자동화.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- Ipsifinder -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section class="section product" id="ipsifinder">
+    <div class="container">
+      <div class="product__header">
+        <div class="product__badge">Live Service · In Operation</div>
+        <h2 class="product__name">Ipsifinder · 입시파인더</h2>
+        <p class="product__tagline">한국 대학 입시 컨설팅 + AI Q&A</p>
+      </div>
+
+      <div class="product__overview">
+        <p class="product__desc">
+          입시파인더는 한국 대학 입시(수시·정시) 정보 서비스입니다.
+          복잡한 한국 입시 시스템(수능·내신·논술·면접·학종)에 대한 학생/학부모의
+          질문에 AI가 1:1 답변하고, 학생 프로필에 맞는 대학·학과 전략을 추천합니다.
+        </p>
+      </div>
+
+      <div class="features-grid features-grid--2col">
+        <div class="feature-card">
+          <div class="feature-card__icon" style="background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%);">💬</div>
+          <h3>AI 입시 Q&A <span class="badge-ai">AI</span></h3>
+          <p>Claude로 한국 입시 시스템 전반에 대한 정밀한 답변. 수능·내신·논술·면접·학종 등 복잡한 제도 해설.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🎯</div>
+          <h3>맞춤 대학·학과 추천</h3>
+          <p>학생 성적·관심사·진로를 기반으로 적합한 대학·학과 추천. 합격 가능성과 전략 분석.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">📊</div>
+          <h3>입시 데이터 분석</h3>
+          <p>전국 대학 입시 결과, 학과별 컷, 경쟁률 데이터 기반 의사결정 지원.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🔗</div>
+          <h3>AcademyOS 연동</h3>
+          <p>학원 학생 데이터와 연계해 진학 컨설팅 통합. 학원장이 한 곳에서 운영 + 입시 가이드.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <!-- Integrated Vision -->
+  <!-- ═══════════════════════════════════════════════════════════ -->
+  <section class="section vision-section" style="background: var(--color-gray-900); color: var(--color-white);">
+    <div class="container container--narrow">
+      <span class="section-label" style="color: var(--color-gray-400);">Integrated Vision</span>
+      <h2 class="vision-title">한국 교육 시장 전체 스택</h2>
+      <p class="vision-desc">
+        세 제품은 한국 학생의 평생 학습 여정을 통합 지원합니다.
+        학원 운영(AcademyOS) → 문제 콘텐츠(Cogito High) → 입시 가이드(Ipsifinder)로
+        이어지는 하나의 생태계를 구축하고 있습니다.
       </p>
+
+      <div class="vision-flow">
+        <div class="vision-flow__item">
+          <div class="vision-flow__product">AcademyOS</div>
+          <div class="vision-flow__role">학원 운영 인프라</div>
+        </div>
+        <div class="vision-flow__arrow">→</div>
+        <div class="vision-flow__item">
+          <div class="vision-flow__product">Cogito High</div>
+          <div class="vision-flow__role">문제 콘텐츠 공급</div>
+        </div>
+        <div class="vision-flow__arrow">→</div>
+        <div class="vision-flow__item">
+          <div class="vision-flow__product">Ipsifinder</div>
+          <div class="vision-flow__role">진학 가이드</div>
+        </div>
+      </div>
+
+      <p class="vision-cta">
+        창업자는 충북 진천에서 서울더함에듀를 직접 운영하며, 모든 제품은 실제 학원 현장의 피드백을 받고 있습니다.
+      </p>
+
+      <div style="margin-top: var(--space-3xl); text-align: center;">
+        <a href="mailto:admin@nowism.kr" class="btn btn--ghost-dark">제휴·문의: admin@nowism.kr</a>
+      </div>
     </div>
   </section>
 
@@ -149,7 +332,50 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   .page-hero__desc {
     font-size: 1.125rem;
-    max-width: 560px;
+    max-width: 640px;
+  }
+
+  /* Product Index */
+  .product-index {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .product-index__item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-lg) var(--space-xl);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    transition: all var(--duration-fast) var(--ease-out);
+  }
+
+  .product-index__item:hover {
+    border-color: var(--color-gray-300);
+    background: var(--color-gray-50);
+    transform: translateY(-1px);
+  }
+
+  .product-index__num {
+    font-size: 0.75rem;
+    font-weight: 600;
+    font-family: var(--font-mono);
+    color: var(--color-gray-400);
+  }
+
+  .product-index__name {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    color: var(--color-gray-900);
+    flex: 1;
+  }
+
+  .product-index__tag {
+    font-size: 0.8125rem;
+    color: var(--color-gray-500);
   }
 
   /* Product */
@@ -180,8 +406,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   }
 
   .product__overview {
-    margin-bottom: var(--space-4xl);
-    max-width: 640px;
+    margin-bottom: var(--space-3xl);
+    max-width: 720px;
   }
 
   .product__desc {
@@ -189,7 +415,47 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     line-height: 1.8;
   }
 
-  /* Features Grid */
+  /* Stats Row */
+  .stats-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-4xl);
+  }
+
+  .stat-card {
+    padding: var(--space-xl);
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-lg);
+    text-align: center;
+  }
+
+  .product--alt .stat-card {
+    background: var(--color-white);
+  }
+
+  .stat-card__value {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: var(--color-gray-900);
+    margin-bottom: var(--space-xs);
+    letter-spacing: -0.02em;
+  }
+
+  .stat-card__label {
+    font-size: 0.875rem;
+    color: var(--color-gray-500);
+  }
+
+  /* Features */
+  .features-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: var(--space-xl);
+    color: var(--color-gray-700);
+  }
+
   .features-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -199,6 +465,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   .feature-card {
     padding: var(--space-2xl);
+    background: var(--color-white);
     border: 1px solid var(--color-gray-100);
     border-radius: var(--radius-lg);
     transition: all var(--duration-normal) var(--ease-out);
@@ -210,35 +477,55 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   }
 
   .feature-card__icon {
-    width: 40px;
-    height: 40px;
+    width: 48px;
+    height: 48px;
     display: flex;
     align-items: center;
     justify-content: center;
     background: var(--color-gray-50);
     border-radius: var(--radius-md);
     margin-bottom: var(--space-lg);
-    color: var(--color-gray-700);
+    font-size: 1.25rem;
   }
 
   .feature-card h3 {
     font-size: 1rem;
     font-weight: 600;
     margin-bottom: var(--space-sm);
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
   }
 
   .feature-card p {
     font-size: 0.9375rem;
     line-height: 1.6;
+    color: var(--color-gray-600);
   }
 
-  /* Tech */
+  .badge-ai {
+    display: inline-block;
+    padding: 0.125rem 0.5rem;
+    font-size: 0.625rem;
+    font-weight: 600;
+    color: #7c3aed;
+    background: #ede9fe;
+    border-radius: var(--radius-full);
+    letter-spacing: 0.05em;
+  }
+
+  /* Tech Section */
   .tech-section {
     text-align: center;
     padding: var(--space-3xl);
     background: var(--color-gray-50);
     border-radius: var(--radius-xl);
     border: 1px solid var(--color-gray-100);
+    margin-bottom: var(--space-3xl);
+  }
+
+  .product--alt .tech-section {
+    background: var(--color-white);
   }
 
   .tech-section__title {
@@ -268,6 +555,98 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     font-family: var(--font-mono);
   }
 
+  /* CTA Box */
+  .cta-box {
+    padding: var(--space-3xl);
+    background: linear-gradient(135deg, var(--color-gray-900) 0%, var(--color-gray-700) 100%);
+    color: var(--color-white);
+    border-radius: var(--radius-xl);
+  }
+
+  .cta-box__content {
+    max-width: 560px;
+  }
+
+  .cta-box h3 {
+    font-size: 1.5rem;
+    color: var(--color-white);
+    margin-bottom: var(--space-md);
+  }
+
+  .cta-box p {
+    color: var(--color-gray-300);
+    margin-bottom: var(--space-xl);
+    line-height: 1.7;
+  }
+
+  .btn--ghost-dark {
+    color: var(--color-white);
+    border-color: var(--color-gray-600);
+  }
+
+  .btn--ghost-dark:hover {
+    background: var(--color-white);
+    color: var(--color-gray-900);
+  }
+
+  /* Vision Section */
+  .vision-section {
+    padding-block: var(--space-5xl);
+  }
+
+  .vision-title {
+    margin-top: var(--space-md);
+    margin-bottom: var(--space-xl);
+    color: var(--color-white);
+  }
+
+  .vision-desc {
+    font-size: 1.0625rem;
+    line-height: 1.8;
+    color: var(--color-gray-300);
+    margin-bottom: var(--space-4xl);
+  }
+
+  .vision-flow {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-md);
+    margin-bottom: var(--space-3xl);
+  }
+
+  .vision-flow__item {
+    padding: var(--space-xl);
+    background: var(--color-gray-800);
+    border-radius: var(--radius-lg);
+    text-align: center;
+  }
+
+  .vision-flow__product {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-white);
+    margin-bottom: var(--space-xs);
+  }
+
+  .vision-flow__role {
+    font-size: 0.875rem;
+    color: var(--color-gray-400);
+  }
+
+  .vision-flow__arrow {
+    text-align: center;
+    font-size: 1.25rem;
+    color: var(--color-gray-500);
+  }
+
+  .vision-cta {
+    text-align: center;
+    font-size: 0.9375rem;
+    color: var(--color-gray-400);
+    line-height: 1.7;
+  }
+
   .section-label {
     display: inline-block;
     font-size: 0.75rem;
@@ -277,15 +656,47 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     color: var(--color-gray-400);
   }
 
+  /* Responsive */
   @media (min-width: 640px) {
+    .product-index {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-index__item {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+
+    .stats-row {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
     .features-grid {
       grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vision-flow {
+      flex-direction: row;
+      align-items: center;
+    }
+
+    .vision-flow__item {
+      flex: 1;
+    }
+
+    .vision-flow__arrow {
+      flex-shrink: 0;
     }
   }
 
   @media (min-width: 1024px) {
     .features-grid {
       grid-template-columns: repeat(3, 1fr);
+    }
+
+    .features-grid--2col {
+      grid-template-columns: repeat(2, 1fr);
     }
   }
 </style>
