@@ -35,7 +35,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <a href="#ipsifinder" class="product-index__item">
           <span class="product-index__num">03</span>
           <span class="product-index__name">Ipsifinder</span>
-          <span class="product-index__tag">입시 컨설팅 · 운영 중</span>
+          <span class="product-index__tag">입시 컨설팅 · 개발 중</span>
         </a>
       </div>
     </div>
@@ -170,18 +170,20 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <section class="section product product--alt" id="cogito-high" style="background: var(--color-gray-50); border-top: 1px solid var(--color-gray-100); border-bottom: 1px solid var(--color-gray-100);">
     <div class="container">
       <div class="product__header">
-        <div class="product__badge">EdTech Content · In Development</div>
+        <div class="product__badge">EdTech Content · Phase 3 Sprint 2 진행 중</div>
         <h2 class="product__name">Cogito High</h2>
-        <p class="product__tagline">수학 문제은행 + AI 변형 문제 생성</p>
+        <p class="product__tagline">한국 수능·내신 대비 AI 수학 변형 문제 엔진</p>
       </div>
 
       <div class="product__overview">
         <p class="product__desc">
-          Cogito High는 한국 중·고등 수학 문제은행 서비스입니다.
-          현재 30만+ 문제를 추출·정제했으며, Anthropic Claude를 활용해
-          각 기본 문제의 변형 문제와 단계별 풀이를 자동 생성합니다.
-          그림 자동화 파이프라인 개발 중이며, AcademyOS와 연동되어 학원 강사가
-          쉽게 활용할 수 있도록 통합됩니다.
+          Cogito High는 한국 중·고등 수학 콘텐츠를 위한 AI 변형 문제 자동 생성 엔진입니다.
+          역대 수능·평가원·학력평가 30년 기출과 EBS 수능특강·기출의 미래를 정제·구조화한
+          문제 corpus 위에서, Anthropic Claude로 변형 문제·쌍둥이 문제·확장 문제·예상 문제·
+          창조 문제를 자동 생성합니다. 모든 변형은 SymPy 수식 자동 검증 + LLM Critic 교차
+          검증 + 인간 검수의 3중 게이트를 통과한 후에만 학습자에게 노출됩니다.
+          학원 운영 SaaS인 <strong>AcademyOS</strong>와 연동되어 강사가 단원·난이도·유형별로
+          즉시 출제 가능한 콘텐츠 자산이 됩니다.
         </p>
       </div>
 
@@ -189,42 +191,146 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <div class="stats-row">
         <div class="stat-card">
           <div class="stat-card__value">300,000+</div>
-          <div class="stat-card__label">기본 문제 추출 완료</div>
+          <div class="stat-card__label">한국 수학 문제 corpus (수능·평가원·학평·EBS·내신)</div>
         </div>
         <div class="stat-card">
-          <div class="stat-card__value">AI 자동화</div>
-          <div class="stat-card__label">변형 문제 + 풀이 생성</div>
+          <div class="stat-card__value">95.6%</div>
+          <div class="stat-card__label">변형 정답 정확률 (자동 회귀 평가, 2026-05 baseline)</div>
         </div>
         <div class="stat-card">
-          <div class="stat-card__value">2026</div>
-          <div class="stat-card__label">베타 출시 예정</div>
+          <div class="stat-card__value">L1~L4</div>
+          <div class="stat-card__label">4계층 변형 분류 (수치·표현·구조·창조)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__value">2026 Q3</div>
+          <div class="stat-card__label">학원 베타 운영 (AcademyOS 연동)</div>
         </div>
       </div>
 
-      <div class="features-grid features-grid--2col">
+      <h3 class="features-heading" style="margin-top: var(--space-2xl);">핵심 기능</h3>
+
+      <div class="features-grid">
         <div class="feature-card">
           <div class="feature-card__icon">📚</div>
-          <h3>30만+ 문제 코퍼스</h3>
-          <p>중1~고3 수학 전 과정. 기출/모의고사/교재 출처별 분류, 단원·난이도·유형별 다층 인덱싱.</p>
+          <h3>30년 기출 + EBS 통합 corpus</h3>
+          <p>수능·6월·9월 모평·3월·4월·7월·10월 학평 30년치, EBS 수능특강·수능완성·기출의 미래,
+          내신 기출 30만+ 문제를 단원·유형·난이도·출처별 다층 인덱싱. 정부 검정 교과서 자료 확장 중.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-card__icon" style="background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%);">🧠</div>
-          <h3>AI 변형 문제 <span class="badge-ai">AI</span></h3>
-          <p>Claude로 기본 문제의 숫자/조건/문맥 변형. 같은 개념을 다른 각도로 검증할 수 있는 유형별 변형 자동 생성.</p>
+          <h3>변형 4계층 자동 생성 <span class="badge-ai">AI</span></h3>
+          <p><strong>L1 수치 변형</strong> (계수·상수 교체) · <strong>L2 표현 보존 변형</strong> (변수명·문맥 재구성) ·
+          <strong>L3 구조 변형</strong> (풀이 흐름 진화) · <strong>L4 창조 변형</strong> (새 유형 융합).
+          한 기준 문제에서 N개의 변형 풀(general·sub·killer·exceed 4등급)을 자동 산출합니다.</p>
         </div>
 
         <div class="feature-card">
-          <div class="feature-card__icon" style="background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%);">📝</div>
-          <h3>단계별 풀이 <span class="badge-ai">AI</span></h3>
-          <p>각 문제별 자동 단계별 풀이. 학생 수준에 맞춰 자세함 조절 가능 (요약형/상세형).</p>
+          <div class="feature-card__icon" style="background: linear-gradient(135deg, #fce7f3 0%, #ddd6fe 100%);">✅</div>
+          <h3>SymPy + Critic 3중 검증 <span class="badge-ai">AI</span></h3>
+          <p>모든 변형이 ① SymPy 수식 자동 검증(정답 일치) ② Claude Opus Critic 교차 검증
+          (풀이 동의) ③ 인간 검수(품질) 3중 게이트 통과. 자동 회귀 평가 시스템(ADR-024)으로
+          모델·프롬프트 변경 시 정확률 회귀를 즉시 감지·차단.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🔁</div>
+          <h3>쌍둥이 문제 매칭</h3>
+          <p>풀이 구조가 동일한 문제 쌍(text·structure·concept 3차원 유사도)을 자동 발견.
+          기출 간 패턴 분석 → 새 변형 규칙 추출 → 자가 강화 루프. 현재 149개 쌍둥이 쌍 적재.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🎯</div>
+          <h3>준킬러·킬러 집중 생성</h3>
+          <p>수학Ⅰ 수열·수학Ⅱ 미분 활용·미적분 정적분·확률과 통계 4단원의 22번·28번·29번·
+          30번 빈출 유형. 시대순 변형 진화 분석(KG 기반)으로 평가원 출제 패턴을 예측하고,
+          교과 범위 dual boundary 안에서 평가원·일타 수준 상회 문제를 창조합니다.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">📐</div>
+          <h3>10차원 품질 평가</h3>
+          <p>변형 문제마다 신선함·학습 효용·인지 자극·다단계 추론·우아함·시험 가능성·풀이
+          다양성·시간 적정성·답안 유일성·교과 범위 준수의 10차원 score를 자동 산출. Multi-agent
+          Debate(Math·Edu·Exam·Student·Meta 5 agents)로 평가 다양성 확보.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-card__icon">🎨</div>
-          <h3>그림 자동 생성</h3>
-          <p>도형·그래프 자동 렌더링 파이프라인 개발 중. SVG 기반 정밀한 수학 그림 자동화.</p>
+          <h3>도형·그래프 자동 렌더링</h3>
+          <p>Vision LLM이 raster 그림을 인식 → pattern JSON 명세 → 깨끗한 SVG 자동 생성.
+          22개 도형 패턴(직각삼각형·원·정육면체·함수 그래프·벤다이어그램 등) 라이브러리로
+          파라미터만 바꿔도 새 그림이 즉시 렌더링.</p>
         </div>
+
+        <div class="feature-card">
+          <div class="feature-card__icon">🔗</div>
+          <h3>AcademyOS 강사 워크플로 연동</h3>
+          <p>학원장이 단원·난이도·유형 필터로 즉시 출제. 학생 풀이 데이터(태블릿 stroke +
+          시간 + 정답) 익명화 수집(Phase 4) → 어려운 변형 식별 → 변형 규칙 자가 강화의
+          알파고 식 양의 되먹임 루프 완성.</p>
+        </div>
+      </div>
+
+      <div class="tech-stack" style="margin-top: var(--space-3xl);">
+        <h3 class="tech-stack__title">Built with Modern AI Stack</h3>
+        <p class="tech-stack__list">
+          <span class="tech-tag">Python 3.12 + Pydantic</span>
+          <span class="tech-tag">PostgreSQL + pgvector</span>
+          <span class="tech-tag">SQLAlchemy + Alembic</span>
+          <span class="tech-tag">Anthropic Claude Sonnet 4.6</span>
+          <span class="tech-tag">Anthropic Claude Opus 4.6 (Critic)</span>
+          <span class="tech-tag">OpenAI text-embedding-3-large (3072d)</span>
+          <span class="tech-tag">SymPy 수식 검증</span>
+          <span class="tech-tag">LangFuse 트레이싱</span>
+          <span class="tech-tag">Dramatiq + Redis async</span>
+          <span class="tech-tag">Ruff + mypy strict</span>
+          <span class="tech-tag">pytest + 80% coverage gate</span>
+          <span class="tech-tag">Google Cloud (예정)</span>
+        </p>
+      </div>
+
+      <div class="data-roadmap" style="margin-top: var(--space-3xl);">
+        <h3 class="data-roadmap__title">개발 로드맵</h3>
+        <div class="roadmap-stages">
+          <div class="roadmap-stage roadmap-stage--done">
+            <div class="roadmap-stage__phase">Phase 1 ✓ (2026 Q1)</div>
+            <div class="roadmap-stage__desc">HWP 파싱 파이프라인 (v18) · 100문제 분석 적재 · 평균 confidence 0.884</div>
+          </div>
+          <div class="roadmap-stage roadmap-stage--done">
+            <div class="roadmap-stage__phase">Phase 2 ✓ (2026 Q2)</div>
+            <div class="roadmap-stage__desc">4계층 변형 엔진 + 149 쌍둥이 매칭 + 변형 규칙 DB 시드 적재 · 단원·유형·난이도 3축 인덱싱</div>
+          </div>
+          <div class="roadmap-stage roadmap-stage--current">
+            <div class="roadmap-stage__phase">Phase 3 (현재, 2026 Q2~Q3)</div>
+            <div class="roadmap-stage__desc">L1~L4 4계층 변형 실측 · 골든셋 회귀 평가 인프라(ADR-024) · 변형 정확률 95.6% baseline · 24 PR 머지 · 5회 회귀 cycle 입증</div>
+          </div>
+          <div class="roadmap-stage">
+            <div class="roadmap-stage__phase">Phase 4 (2026 Q4)</div>
+            <div class="roadmap-stage__desc">알파고 식 자가 강화 루프 · 시대순 변형 진화 분석(KG) · 평가원 출제 패턴 예측 · 학원 베타 운영 · 학생 풀이 데이터 익명화 수집</div>
+          </div>
+          <div class="roadmap-stage">
+            <div class="roadmap-stage__phase">Phase 5 (2027)</div>
+            <div class="roadmap-stage__desc">RLAIF/DPO 모델 fine-tune · 단원·유형 taxonomy 자동 진화 · 정식 출시 · 전국 학원 SaaS 통합</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="discipline-section" style="margin-top: var(--space-3xl); padding: var(--space-xl); background: var(--color-white); border-radius: var(--radius-lg); border: 1px solid var(--color-gray-100);">
+        <h3 class="discipline-section__title" style="margin: 0 0 var(--space-md) 0; font-size: var(--text-lg); color: var(--color-gray-900);">엔지니어링 디스플린</h3>
+        <p style="margin: 0 0 var(--space-md) 0; color: var(--color-gray-700); line-height: 1.7;">
+          AI 콘텐츠 엔진은 신뢰성이 곧 가치입니다. Cogito High는 모든 변경에 대해 자동 회귀 평가가
+          작동하며, 변형 정답률·통과율·비용·지연 시간이 실시간 추적됩니다.
+        </p>
+        <ul style="margin: 0; padding-left: var(--space-md); color: var(--color-gray-700); line-height: 1.8;">
+          <li>모든 LLM 호출은 cache 레이어 경유 · 동일 입력 재호출 0 비용</li>
+          <li>모든 LLM 출력은 Pydantic 스키마 검증 · 형식 오류 자동 차단</li>
+          <li>골든셋 회귀 평가 통과 없이 main 머지 금지(15문제 × 3 trial = 45 trial baseline)</li>
+          <li>변형 규칙 DB 수정은 PR + 본인 승인 + ADR(아키텍처 의사결정 기록) 필수</li>
+          <li>모든 학생 데이터는 익명화 hash 후에만 분석 (개인정보보호법 + GDPR 대비)</li>
+          <li>26개 ADR 문서로 모든 핵심 의사결정 추적 (ADR-001 ~ ADR-024)</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -235,7 +341,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <section class="section product" id="ipsifinder">
     <div class="container">
       <div class="product__header">
-        <div class="product__badge">Phase 2 Public Beta · 110 University Coverage</div>
+        <div class="product__badge">Phase 2 Internal Build · 110 University Coverage</div>
         <h2 class="product__name">Ipsifinder · 입시파인더</h2>
         <p class="product__tagline">내 점수로 정시전형 동시 비교 + AI 모집요강 챗봇</p>
       </div>
